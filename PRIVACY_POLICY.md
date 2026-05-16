@@ -52,7 +52,7 @@ You can also manage advertising privacy choices through your device settings and
 
 If you have questions about this privacy policy, contact:
 
-ofsen03@gmail.com
+ofsen2117@gmail.com
 
 ## Changes
 
